@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "God Wand - Resources",
+    "description": "Resource pack companion for God Wand.",
+    "uuid": "c0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0201",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 80]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0202",
+      "version": [1, 0, 0]
+    }
+  ]
+}
