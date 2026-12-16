@@ -1,0 +1,26 @@
+name: Build God Wand Add-on
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Package add-on
+        run: |
+          mkdir -p dist
+          cd God_Wand_BP
+          zip -r ../dist/God_Wand.mcaddon .
+          cd ../God_Wand_RP
+          zip -r ../dist/God_Wand.mcaddon .
+      - name: Upload add-on
+        uses: actions/upload-artifact@v4
+        with:
+          name: God-Wand-Bedrock
+          path: dist/God_Wand.mcaddon
+          if-no-files-found: error
