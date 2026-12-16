@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "God Wand - Behavior",
+    "description": "Adds the God Wand and its magical utility powers.",
+    "uuid": "b0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0101",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 80]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "b0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0102",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0103",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.2.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.0.0"
+    },
+    {
+      "uuid": "c0e1c0d0-8c11-4b2d-9f2d-8a3c8a9b0201",
+      "version": [1, 0, 0]
+    }
+  ]
+}
