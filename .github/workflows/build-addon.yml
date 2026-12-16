@@ -15,9 +15,11 @@ jobs:
         run: |
           mkdir -p dist
           cd God_Wand_BP
-          zip -r ../dist/God_Wand.mcaddon .
+          zip -r ../dist/God_Wand_BP.mcpack .
           cd ../God_Wand_RP
-          zip -r ../dist/God_Wand.mcaddon .
+          zip -r ../dist/God_Wand_RP.mcpack .
+          cd ../dist
+          zip God_Wand.mcaddon God_Wand_BP.mcpack God_Wand_RP.mcpack
       - name: Upload add-on
         uses: actions/upload-artifact@v4
         with:
